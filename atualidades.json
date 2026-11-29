@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-11-29",
  "perguntas": [
   {
    "id": "20261121-01",
@@ -883,6 +883,246 @@
    "fonte": "RTP / Lusa / DNoticias",
    "url": "https://www.rtp.pt/noticias/economia/portugal-gerou-708-de-eletricidade-renovavel-em-setembro_n1771572",
    "data": "2026-10-14"
+  },
+  {
+   "id": "20261129-01",
+   "d": 2,
+   "t": "cie",
+   "q": "Que telescópio espacial da NASA, que vai estudar a energia escura e os exoplanetas, foi lançado num foguetão Falcon Heavy em agosto de 2026?",
+   "a": [
+    "Nancy Grace Roman",
+    "James Webb",
+    "Hubble",
+    "Kepler"
+   ],
+   "e": "O telescópio Nancy Grace Roman partiu do Centro Espacial Kennedy a 30 de agosto de 2026 e tem uma câmara de 300 megapíxeis.",
+   "fonte": "NASA / ESA",
+   "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+   "data": "2026-08-30"
+  },
+  {
+   "id": "20261129-02",
+   "d": 3,
+   "t": "cie",
+   "q": "A tripulação da missão Artemis III, anunciada em 2026, inclui um astronauta europeu da ESA. De que país é Luca Parmitano?",
+   "a": [
+    "Itália",
+    "França",
+    "Alemanha",
+    "Espanha"
+   ],
+   "e": "O italiano Luca Parmitano vai ser o piloto da Artemis III, uma missão de teste em órbita da Terra prevista para 2027.",
+   "fonte": "NASA / NPR",
+   "url": "https://nasa.gov/news-release/nasa-marches-toward-artemis-iii-mission-in-2027-names-crew-members/",
+   "data": "2026-06-09"
+  },
+  {
+   "id": "20261129-03",
+   "d": 2,
+   "t": "cie",
+   "q": "O Governo anunciou que vai classificar o litoral de Salir do Porto e a Serra do Bouro como Monumento Natural. Em que concelho fica esta zona?",
+   "a": [
+    "Caldas da Rainha",
+    "Nazaré",
+    "Peniche",
+    "Óbidos"
+   ],
+   "e": "A área tem 652 hectares, com pegadas de dinossauro, uma duna e uma gruta, e é o primeiro Monumento Natural nacional desde 2009.",
+   "fonte": "RTP / Lusa / Gazeta das Caldas",
+   "url": "https://www.rtp.pt/noticias/pais/governo-vai-classificar-litoral-de-salir-e-serra-do-bouro-como-monumento-natural_n1782228",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "20261129-04",
+   "d": 2,
+   "t": "cie",
+   "q": "Em março de 2026, Portugal lançou os satélites Camões, Pessoa, Saramago e Agustina. Para que vão servir principalmente?",
+   "a": [
+    "Navegação e comunicação marítima",
+    "Previsão do tempo",
+    "Televisão por satélite",
+    "Estudo de Marte"
+   ],
+   "e": "Os quatro satélites da Constelação Lusíada têm nomes de escritores portugueses e vão dar informação em tempo real aos navios no Atlântico.",
+   "fonte": "Observador / Governo de Portugal",
+   "url": "https://observador.pt/2026/03/30/agora-e-que-comeca-o-trabalho-portugal-foi-a-boleia-da-spacex-e-lancou-seis-satelites-para-o-espaco/",
+   "data": "2026-03-30"
+  },
+  {
+   "id": "20261129-05",
+   "d": 3,
+   "t": "cie",
+   "q": "A nave de carga Cygnus da missão NG-25, que partiu para a Estação Espacial Internacional no fim de novembro de 2026, tem o nome de que astronauta das missões Apollo 8 e Apollo 13?",
+   "a": [
+    "Jim Lovell",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "e": "A Northrop Grumman deu à nave o nome S.S. James \"Jim\" A. Lovell, em homenagem ao comandante da Apollo 13.",
+   "fonte": "Northrop Grumman / SpacePolicyOnline",
+   "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+   "data": "2026-11-29"
+  },
+  {
+   "id": "20261129-06",
+   "d": 2,
+   "t": "cul",
+   "q": "Em que cidade abriu a 28 de novembro de 2026 o novo museu instalado num antigo mercado vitoriano de Smithfield?",
+   "a": [
+    "Londres",
+    "Paris",
+    "Dublin",
+    "Edimburgo"
+   ],
+   "e": "O London Museum mudou-se para o antigo mercado de Smithfield e mostra 450 mil anos da história de Londres.",
+   "fonte": "London Museum / The Art Newspaper",
+   "url": "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-smithfield-will-open-doors/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "20261129-07",
+   "d": 1,
+   "t": "cul",
+   "q": "Que montanha da Grécia, que na mitologia era a casa de Zeus, passou a Património Mundial da UNESCO em 2026?",
+   "a": [
+    "Monte Olimpo",
+    "Monte Parnaso",
+    "Monte Atos",
+    "Monte Ida"
+   ],
+   "e": "O Monte Olimpo, o ponto mais alto da Grécia com 2918 metros, foi inscrito pela UNESCO na reunião de Busan, na Coreia do Sul.",
+   "fonte": "Euronews / ONU News",
+   "url": "https://www.euronews.com/culture/2026/07/26/mount-olympus-and-d-day-beaches-added-to-unesco-world-heritage-list",
+   "data": "2026-07-26"
+  },
+  {
+   "id": "20261129-08",
+   "d": 3,
+   "t": "cul",
+   "q": "Que país de língua portuguesa conseguiu em 2026 o seu primeiro Património Mundial da UNESCO, com as suas antigas roças?",
+   "a": [
+    "São Tomé e Príncipe",
+    "Cabo Verde",
+    "Timor-Leste",
+    "Angola"
+   ],
+   "e": "As roças de São Tomé e Príncipe, antigas propriedades agrícolas do século XIX, foram o primeiro sítio do país na lista da UNESCO.",
+   "fonte": "ONU News / Euronews",
+   "url": "https://news.un.org/en/story/2026/07/1168043",
+   "data": "2026-07-26"
+  },
+  {
+   "id": "20261129-09",
+   "d": 2,
+   "t": "cul",
+   "q": "«Noites Perdidas» é o nome do novo álbum feito com gravações inéditas de que fadista?",
+   "a": [
+    "Amália Rodrigues",
+    "Carlos do Carmo",
+    "Mariza",
+    "Ana Moura"
+   ],
+   "e": "O álbum junta testes de estúdio de Amália gravados em 1963 em Paço de Arcos e um recital dado em São Paulo em 1967.",
+   "fonte": "Lusa / Sábado / Notícias ao Minuto",
+   "url": "https://www.sabado.pt/gps/musica/detalhe/gravacoes-ineditas-de-amalia-rodrigues-dao-origem-a-album-noites-perdidas",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "20261129-10",
+   "d": 3,
+   "t": "cul",
+   "q": "Em 2026, Portugal entregou pela primeira vez um Prémio Nacional dedicado a que forma de arte?",
+   "a": [
+    "Banda desenhada",
+    "Fotografia",
+    "Dança",
+    "Arquitetura"
+   ],
+   "e": "O primeiro Prémio Nacional de Banda Desenhada distinguiu a carreira de António Jorge Gonçalves, e os prémios foram entregues no festival Amadora BD.",
+   "fonte": "RTP / Governo de Portugal",
+   "url": "https://www.rtp.pt/noticias/cultura/1o-premio-nacional-de-banda-desenhada-distingue-carreira-de-antonio-jorge-goncalves_n1750013",
+   "data": "2026-06-29"
+  },
+  {
+   "id": "20261129-11",
+   "d": 2,
+   "t": "pol",
+   "q": "Christine Lagarde anunciou que vai deixar a presidência de que instituição a 7 de fevereiro de 2027?",
+   "a": [
+    "Banco Central Europeu",
+    "Fundo Monetário Internacional",
+    "Comissão Europeia",
+    "Banco Mundial"
+   ],
+   "e": "Lagarde vai sair do BCE cerca de nove meses antes do fim do mandato, que terminava em outubro de 2027.",
+   "fonte": "RTP / Boston Globe (AP)",
+   "url": "https://www.rtp.pt/noticias/economia/christine-lagarde-deixa-presidencia-do-bce-a-7-de-fevereiro_n1775264",
+   "data": "2026-10-29"
+  },
+  {
+   "id": "20261129-12",
+   "d": 2,
+   "t": "pol",
+   "q": "Com o novo regime aprovado pelo Governo em 2026, quem pode ensinar a conduzir um candidato à carta de ligeiros, como alternativa às aulas práticas na escola de condução?",
+   "a": [
+    "Um tutor registado, por exemplo um pai ou avô",
+    "Qualquer amigo, sem registo",
+    "Só um agente da PSP",
+    "Um professor da escola do candidato"
+   ],
+   "e": "O regime de aprendizagem com tutor é para maiores de 18 anos que querem a carta de categoria B, e o exame final continua obrigatório.",
+   "fonte": "RTP / DN",
+   "url": "https://www.rtp.pt/noticias/politica/governo-aprova-regime-que-permite-aprender-a-conduzir-com-tutor_n1712184",
+   "data": "2026-01-22"
+  },
+  {
+   "id": "20261129-13",
+   "d": 2,
+   "t": "mun",
+   "q": "Segundo o serviço europeu Copernicus, como ficou outubro de 2026 em termos de temperatura média global?",
+   "a": [
+    "Foi o outubro mais quente de sempre",
+    "Foi o outubro mais frio do século",
+    "Ficou igual à média dos últimos 30 anos",
+    "Foi o mês mais chuvoso de sempre"
+   ],
+   "e": "Em outubro de 2026 a temperatura global ficou 1,75 °C acima do nível pré-industrial, o valor mais alto registado para esse mês.",
+   "fonte": "Copernicus (C3S) / Down To Earth",
+   "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
+   "data": "2026-11-05"
+  },
+  {
+   "id": "20261129-14",
+   "d": 2,
+   "t": "mun",
+   "q": "Segundo as estimativas do INE divulgadas em 2026, quantas pessoas residiam em Portugal no final de 2025?",
+   "a": [
+    "Cerca de 11,4 milhões",
+    "Cerca de 9,8 milhões",
+    "Cerca de 10,3 milhões",
+    "Cerca de 12,6 milhões"
+   ],
+   "e": "O INE estimou 11 424 031 residentes a 31 de dezembro de 2025.",
+   "fonte": "RTP / DN (dados INE)",
+   "url": "https://www.rtp.pt/noticias/pais/populacao-residente-em-portugal-atinge-114-milhoes-14-sao-estrangeiros_n1748664",
+   "data": "2026-06-22"
+  },
+  {
+   "id": "20261129-15",
+   "d": 3,
+   "t": "mun",
+   "q": "A agência de notícias portuguesa Lusa celebra em 2026 quantos anos de existência?",
+   "a": [
+    "40 anos",
+    "25 anos",
+    "50 anos",
+    "60 anos"
+   ],
+   "e": "A Lusa nasceu em 1986 da fusão das agências ANOP e NP e assinalou os 40 anos com uma exposição na Assembleia da República.",
+   "fonte": "Observador / ECO",
+   "url": "https://observador.pt/2026/05/26/celebrar-a-lusa-e-celebrar-o-jornalismo-credivel-agencia-de-noticias-assinala-40-anos-com-exposicao-no-parlamento/",
+   "data": "2026-05-26"
   }
  ]
 }
