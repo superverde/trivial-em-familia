@@ -48,6 +48,8 @@ Juntar as perguntas ao fim da lista `perguntas` em `atualidades.json` e atualiza
 - Evitar: tragédias com mortos, crimes, pormenores violentos, rumores, opiniões, previsões, temas que dividam politicamente de forma partidária. Formulação neutra.
 - Verificar também se alguma pergunta antiga ficou desatualizada por uma notícia nova (por exemplo, mudou o titular de um cargo). Nesse caso, reformular essa pergunta no tempo passado, com datas.
 
+- **Nunca apagar Atualidades** (decisão do Pedro a 01/12/2026): as perguntas de `atualidades.json` ficam no repositório para sempre, mesmo as mais antigas. Aceitam-se notícias dos últimos 5 anos, sempre com data, fonte e url. Se uma pergunta antiga ficar desatualizada, reformula-se (no passado, com datas) em vez de a apagar.
+
 ## 4. Validar e gerar
 `node tools/build.js` → `problemas` tem de estar vazio (corrigir e repetir). Confirmar que `atualidades.json` é JSON válido.
 Subir a versão da cache em `sw.js` (`trivial-vN` → `trivial-vN+1`) para os telemóveis receberem as perguntas novas.
