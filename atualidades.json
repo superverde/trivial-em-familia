@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-12-08",
  "perguntas": [
   {
    "id": "20261121-01",
@@ -1123,6 +1123,246 @@
    "fonte": "Observador / ECO",
    "url": "https://observador.pt/2026/05/26/celebrar-a-lusa-e-celebrar-o-jornalismo-credivel-agencia-de-noticias-assinala-40-anos-com-exposicao-no-parlamento/",
    "data": "2026-05-26"
+  },
+  {
+   "id": "20261208-01",
+   "d": 2,
+   "t": "pol",
+   "q": "Que documento, que não era revisto desde 2013, teve uma proposta de revisão aprovada pelo Governo a 3 de dezembro de 2026?",
+   "a": [
+    "Conceito Estratégico de Defesa Nacional",
+    "Programa Nacional de Reformas",
+    "Plano Rodoviário Nacional",
+    "Lei de Bases do Sistema Educativo"
+   ],
+   "e": "A proposta segue para a Assembleia da República sob a forma de Grandes Opções.",
+   "fonte": "Observador / Diário de Notícias",
+   "url": "https://observador.pt/2026/12/03/governo-aprova-proposta-de-novo-conceito-estrategico-de-defesa-nacional-que-nao-era-revisto-ha-13-anos/",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "20261208-02",
+   "d": 3,
+   "t": "pol",
+   "q": "Em dezembro de 2026, que programa de fundos europeus passou a garantir o financiamento de projetos do PRR que não ficaram concluídos a tempo?",
+   "a": [
+    "PT 2030",
+    "Programa LIFE",
+    "Horizonte Europa",
+    "Erasmus+"
+   ],
+   "e": "O decreto-lei foi aprovado em Conselho de Ministros a 3 de dezembro.",
+   "fonte": "Executive Digest / Lusa; Tâmega TV",
+   "url": "https://executivedigest.sapo.pt/governo-assegura-financiamento-do-pt-2030-para-projetos-que-sairam-do-prr/",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "20261208-03",
+   "d": 3,
+   "t": "pol",
+   "q": "Segundo a Estratégia Turismo 2035, apresentada em outubro de 2026, que valor de receitas turísticas prevê Portugal ultrapassar em 2035?",
+   "a": [
+    "53 mil milhões de euros",
+    "13 mil milhões de euros",
+    "30 mil milhões de euros",
+    "90 mil milhões de euros"
+   ],
+   "e": "A estratégia aponta também para cerca de 50 milhões de turistas.",
+   "fonte": "Observador / SAPO",
+   "url": "https://observador.pt/2026/10/22/portugal-preve-50-milhoes-de-turistas-e-53-mil-milhoes-de-receitas-em-2035-estrategia-ja-aprovada/",
+   "data": "2026-10-22"
+  },
+  {
+   "id": "20261208-04",
+   "d": 2,
+   "t": "mun",
+   "q": "Como terminou a cimeira do clima COP31, em Antalya, em novembro de 2026?",
+   "a": [
+    "Sem acordo sobre um texto global final",
+    "Com um tratado para acabar com o carvão em 2030",
+    "Com a criação de um imposto mundial sobre o carbono",
+    "Foi cancelada antes do início"
+   ],
+   "e": "A proposta de pacto foi rejeitada, em parte por não referir claramente os combustíveis fósseis, embora outros textos tenham sido adotados.",
+   "fonte": "Carbon Brief / ONU News",
+   "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+   "data": "2026-11-22"
+  },
+  {
+   "id": "20261208-05",
+   "d": 3,
+   "t": "mun",
+   "q": "Que país africano foi indicado como anfitrião da cimeira do clima COP32, em 2027?",
+   "a": [
+    "Etiópia",
+    "Quénia",
+    "Nigéria",
+    "Marrocos"
+   ],
+   "e": "A conferência está prevista para novembro de 2027.",
+   "fonte": "Carbon Brief / Africa.com",
+   "url": "https://africa.com/climate-change/after-cop31-africas-climate-finance-priorities-head-to-addis-ababa",
+   "data": "2026-11-22"
+  },
+  {
+   "id": "20261208-06",
+   "d": 3,
+   "t": "mun",
+   "q": "Que jurista sul-africana foi distinguida com o Prémio Nobel da Paz de 2026?",
+   "a": [
+    "Navi Pillay",
+    "Graça Machel",
+    "Thuli Madonsela",
+    "Fatou Bensouda"
+   ],
+   "e": "Foi reconhecida pelo seu contributo para a justiça penal internacional.",
+   "fonte": "Exame / e-konomista",
+   "url": "https://exame.com/mundo/premio-nobel-2026-veja-todos-os-vencedores-deste-ano/",
+   "data": "2026-10-09"
+  },
+  {
+   "id": "20261208-07",
+   "d": 3,
+   "t": "cie",
+   "q": "Por que observatório de neutrinos, no Polo Sul, recebeu Francis Halzen o Prémio Nobel da Física de 2026?",
+   "a": [
+    "IceCube",
+    "LIGO",
+    "ALMA",
+    "Super-Kamiokande"
+   ],
+   "e": "O IceCube usa o gelo da Antártida para detetar neutrinos vindos do espaço.",
+   "fonte": "Exame / e-konomista",
+   "url": "https://www.e-konomista.pt/premios-nobel-2026/",
+   "data": "2026-10-06"
+  },
+  {
+   "id": "20261208-08",
+   "d": 3,
+   "t": "cie",
+   "q": "O Nobel da Medicina de 2026 premiou descobertas que permitem controlar neurónios com que meio?",
+   "a": [
+    "Luz",
+    "Som",
+    "Frio",
+    "Ímanes"
+   ],
+   "e": "A técnica chama-se optogenética e partiu de uma proteína sensível à luz encontrada numa alga.",
+   "fonte": "Exame / e-konomista",
+   "url": "https://www.e-konomista.pt/premios-nobel-2026/",
+   "data": "2026-10-05"
+  },
+  {
+   "id": "20261208-09",
+   "d": 2,
+   "t": "cie",
+   "q": "Em dezembro de 2026, um estudo em que tipo de local em Portugal revelou sinais químicos que podem ajudar a procurar vida noutros planetas?",
+   "a": [
+    "Grutas",
+    "Salinas",
+    "Minas a céu aberto",
+    "Dunas"
+   ],
+   "e": "A equipa estudou o ar das grutas de Vale Telheiro, em Loulé, e do Almonda, em Torres Novas.",
+   "fonte": "Observador / Diário de Notícias / Barlavento",
+   "url": "https://observador.pt/2026/12/03/investigacao-em-grutas-portuguesas-pode-ajudar-a-procurar-vida-em-outros-planetas/",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "20261208-10",
+   "d": 3,
+   "t": "cie",
+   "q": "De que país são os satélites de radar CHORUS, lançados num foguetão Falcon 9 a 4 de dezembro de 2026?",
+   "a": [
+    "Canadá",
+    "Japão",
+    "Brasil",
+    "Índia"
+   ],
+   "e": "Os satélites são da empresa MDA e servem para observar a Terra.",
+   "fonte": "Space.com / TLDR Daily News",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "20261208-11",
+   "d": 2,
+   "t": "cul",
+   "q": "Que género de música e dança de Angola foi classificado pela UNESCO como Património Imaterial da Humanidade em dezembro de 2026?",
+   "a": [
+    "Semba",
+    "Kizomba",
+    "Kuduro",
+    "Morna"
+   ],
+   "e": "O semba é considerado uma das raízes de outros ritmos angolanos.",
+   "fonte": "Observador / TSF / Diário de Notícias",
+   "url": "https://observador.pt/2026/12/02/semba-angolano-classificado-patrimonio-imaterial-da-unesco/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "20261208-12",
+   "d": 2,
+   "t": "cul",
+   "q": "A cozinha de que país entrou na lista do Património Imaterial da UNESCO em 2026, na reunião realizada em Xiamen?",
+   "a": [
+    "China",
+    "Japão",
+    "Tailândia",
+    "Peru"
+   ],
+   "e": "Foi a primeira vez que a reunião deste comité se realizou na China.",
+   "fonte": "Qazinform / Travel Tomorrow",
+   "url": "https://qazinform.com/news/unesco-adds-60-new-elements-to-intangible-cultural-heritage-list-a6a99d",
+   "data": "2026-12-05"
+  },
+  {
+   "id": "20261208-13",
+   "d": 3,
+   "t": "cul",
+   "q": "Que expressão foi escolhida pela Oxford University Press como palavra do ano de 2026?",
+   "a": [
+    "Slopaganda",
+    "Brain rot",
+    "Goblin mode",
+    "Rizz"
+   ],
+   "e": "Junta «slop» (conteúdo de má qualidade feito por IA) e «propaganda».",
+   "fonte": "Yahoo / Gizmodo / TechSpot",
+   "url": "https://gizmodo.com/slopaganda-is-oxford-dictionaries-2026-word-of-the-year-2000847536",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "20261208-14",
+   "d": 2,
+   "t": "cul",
+   "q": "Que escritora canadiana venceu o Prémio Nobel da Literatura de 2026?",
+   "a": [
+    "Anne Carson",
+    "Margaret Atwood",
+    "Alice Munro",
+    "Louise Penny"
+   ],
+   "e": "Anne Carson é poeta, tradutora e estudiosa da Antiguidade clássica.",
+   "fonte": "Observador / Notícias ao Minuto",
+   "url": "https://observador.pt/2026/10/08/escritora-canadiana-anne-carson-vence-o-nobel-da-literatura-de-2026/",
+   "data": "2026-10-08"
+  },
+  {
+   "id": "20261208-15",
+   "d": 3,
+   "t": "cul",
+   "q": "Que professor e tradutor espanhol, da Universidade de Évora, venceu o Prémio Luso-Espanhol de Arte e Cultura de 2026?",
+   "a": [
+    "Antonio Sáez Delgado",
+    "Perfecto Cuadrado",
+    "Ángel Campos Pámpano",
+    "Pablo Javier Pérez López"
+   ],
+   "e": "Traduziu autores como Fernando Pessoa, José Saramago e Lídia Jorge.",
+   "fonte": "Diário de Notícias / Diário do Sul",
+   "url": "https://diariodosul.pt/2026/12/04/antonio-saez-delgado-e-o-vencedor-do-premio-luso-espanhol-de-arte-e-cultura-2026/",
+   "data": "2026-12-04"
   }
  ]
 }
